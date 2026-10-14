@@ -40,7 +40,7 @@ function haq(html, params, options) {
 
   const $ = cheerio.load(html, defaults(options.htmlparserOptions, {_useHtmlParser2: true}));
 
-  $('a').each((i, elem) => {
+  $('a').each((_i, elem) => {
     $(elem).attr('href', (i, value) => modifyUrl(value, params, options));
   });
 
