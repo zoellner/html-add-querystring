@@ -24,3 +24,6 @@ assert.strictEqual(resultIgnore, '<html><head></head><body><a href="http://examp
 assert.strictEqual(resultRelative, '<html><head></head><body><a href="http://example.com/?foo=baz">Url Test</a></body></html>');
 assert.strictEqual(resultNotStrict, htmlInvalidUrl);
 assert.throws(resultStrict, err => err.code === 'ERR_INVALID_URL');
+
+const htmlNoHref = '<p><a name="top">No href</a></p>';
+assert.strictEqual(haq(htmlNoHref, params), htmlNoHref);
