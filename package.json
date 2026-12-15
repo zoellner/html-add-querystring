@@ -3,6 +3,9 @@
   "version": "2.0.0",
   "description": "Add querystring parameters to all links in html code",
   "main": "index.js",
+  "files": [
+    "index.js"
+  ],
   "engines": {
     "node": ">=20.19.0"
   },
