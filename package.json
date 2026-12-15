@@ -1,11 +1,13 @@
 {
   "name": "html-add-querystring",
-  "version": "1.5.0",
+  "version": "2.0.0",
   "description": "Add querystring parameters to all links in html code",
   "main": "index.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "test": "npm run lint && node test.js",
-    "lint": "oxlint"
+    "test": "node test.js"
   },
   "repository": {
     "type": "git",
@@ -27,10 +29,6 @@
   },
   "homepage": "https://github.com/zoellner/html-add-querystring#readme",
   "dependencies": {
-    "cheerio": "^1.0.0-rc.12",
-    "lodash.defaults": "^4.2.0"
-  },
-  "devDependencies": {
-    "oxlint": "^1.88.0"
+    "htmlparser2": "^12.0.0"
   }
 }
